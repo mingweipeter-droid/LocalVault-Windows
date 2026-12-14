@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/DEVELOPMENT.md
+!/LICENSE
+!/source/
+!/source/*.cs
+!/source/Theme.xaml
+!/source/build.ps1
+!/source/excelLib/
+!/source/excelLib/ExcelDataReader.dll
+!/source/excelLib/ExcelNumberFormat.dll
+!/source/excelLib/*-LICENSE.txt
